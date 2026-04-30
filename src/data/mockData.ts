@@ -214,7 +214,7 @@ function generateVehicles(state: string, totalCount: number, beats: Beat[], avgU
   });
 }
 
-const seed: Array<Omit<Distributor, 'daily' | 'beats' | 'vehicles' | 'uniqueCustomers' | 'retailAccounts'> & { scale: number; beatCount: number; vehicleCount: number }> = [
+const seed: Array<Omit<Distributor, 'daily' | 'beats' | 'vehicles' | 'uniqueCustomers' | 'retailAccounts' | 'active' | 'businessType' | 'logisticsDomain' | 'serviceType' | 'defaultVehicleTypes' | 'contactPersonName' | 'phone' | 'email' | 'address' | 'gstNumber' | 'panNumber' | 'createdAt'> & { scale: number; beatCount: number; vehicleCount: number }> = [
   { id: 'd01', companyId: 'co_itc', code: 'ITC-DEL-01', name: 'Delhi North Distributor', city: 'Delhi',      state: 'Delhi',         region: 'North',   lat: 28.7041, lng: 77.1025, gpsEnabled: true,  scale: 1.00, beatCount: 12, vehicleCount: 28 },
   { id: 'd02', companyId: 'co_itc', code: 'ITC-MUM-02', name: 'Mumbai West Distributor', city: 'Mumbai',      state: 'Maharashtra',   region: 'West',    lat: 19.0760, lng: 72.8777, gpsEnabled: true,  scale: 1.35, beatCount: 14, vehicleCount: 34 },
   { id: 'd03', companyId: 'co_itc', code: 'ITC-BLR-03', name: 'Bengaluru Central',       city: 'Bengaluru',   state: 'Karnataka',     region: 'South',   lat: 12.9716, lng: 77.5946, gpsEnabled: true,  scale: 1.10, beatCount: 11, vehicleCount: 24 },

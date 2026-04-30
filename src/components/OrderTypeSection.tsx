@@ -17,7 +17,7 @@ export default function OrderTypeSection({ delivered, netSale }: Props) {
             <Pie data={rows} dataKey="count" nameKey="type" innerRadius={55} outerRadius={85} paddingAngle={3}>
               {rows.map((r, i) => <Cell key={i} fill={r.color} />)}
             </Pie>
-            <Tooltip contentStyle={{ fontSize: 12, borderRadius: 8 }} formatter={(v: number, _n, p: any) => [`${num(v)} orders (${(p.payload.share * 100).toFixed(0)}%)`, p.payload.type]} />
+            <Tooltip contentStyle={{ fontSize: 12, borderRadius: 8 }} formatter={(v, _n, p: any) => [`${num(Number(v))} orders (${(p.payload.share * 100).toFixed(0)}%)`, p.payload.type]} />
           </PieChart>
         </ResponsiveContainer>
       </div>

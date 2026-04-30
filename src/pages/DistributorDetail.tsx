@@ -22,7 +22,7 @@ import SLAChart from '../components/SLAChart';
 import OrderTypeSection from '../components/OrderTypeSection';
 import CategorySection from '../components/CategorySection';
 import StatusSection from '../components/StatusSection';
-import Filters, { type FilterState } from '../components/Filters';
+import Filters, { DEFAULT_FILTERS, type FilterState } from '../components/Filters';
 import { distributors, scaleDailyForBeat, setDistributorActive, summarize } from '../data/mockData';
 import { detectAnomalies } from '../utils/derived';
 import { inr, num, pct } from '../utils/format';
@@ -33,9 +33,7 @@ export default function DistributorDetail() {
   const { id } = useParams<{ id: string }>();
   const { user } = useAuth();
   const d = useMemo(() => distributors.find((x) => x.id === id), [id]);
-  const [filters, setFilters] = useState<FilterState>({
-    region: 'All', range: '30d', beat: 'All',
-  });
+  const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS);
   const [selectedDate, setSelectedDate] = useState<string | null>(null);
 
   if (!d) return <Navigate to="/" replace />;

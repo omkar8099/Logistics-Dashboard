@@ -18,7 +18,7 @@ export default function UtilizationTripleChart({ rows }: Props) {
           <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
           <XAxis dataKey="date" tick={{ fontSize: 11, fill: '#64748b' }} axisLine={false} tickLine={false} />
           <YAxis domain={[0, 115]} tick={{ fontSize: 12, fill: '#64748b' }} axisLine={false} tickLine={false} tickFormatter={(v) => `${v}%`} />
-          <Tooltip contentStyle={{ fontSize: 12, borderRadius: 8, border: '1px solid #e2e8f0' }} formatter={(v: number) => `${v}%`} />
+          <Tooltip contentStyle={{ fontSize: 12, borderRadius: 8, border: '1px solid #e2e8f0' }} formatter={(v) => `${v}%`} />
           <Legend wrapperStyle={{ fontSize: 12 }} />
           <ReferenceLine y={100} stroke="#dc2626" strokeDasharray="4 3" />
           <Line type="monotone" dataKey="Weight"          stroke="#1e3a8a" strokeWidth={2.5} dot={{ r: 3 }} />

@@ -25,7 +25,7 @@ export default function CategorySection({ delivered, netSale }: Props) {
             <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
             <XAxis type="number" tick={{ fontSize: 10, fill: '#64748b' }} axisLine={false} tickLine={false} tickFormatter={(v) => inr(v).replace('₹', '')} />
             <YAxis type="category" dataKey="category" width={110} tick={{ fontSize: 11, fill: '#0f172a' }} axisLine={false} tickLine={false} interval={0} />
-            <Tooltip contentStyle={{ fontSize: 12, borderRadius: 8, border: '1px solid #e2e8f0' }} formatter={(v: number) => inr(v)} />
+            <Tooltip contentStyle={{ fontSize: 12, borderRadius: 8, border: '1px solid #e2e8f0' }} formatter={(v) => inr(Number(v))} />
             <Bar dataKey="value" radius={[0, 6, 6, 0]}>
               {chartData.map((d, i) => <Cell key={i} fill={d.color} />)}
             </Bar>

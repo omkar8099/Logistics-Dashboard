@@ -27,7 +27,7 @@ export default function SalesChart({ rows }: Props) {
           <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
           <XAxis dataKey="date" tick={{ fontSize: 11, fill: '#64748b' }} axisLine={false} tickLine={false} />
           <YAxis tick={{ fontSize: 11, fill: '#64748b' }} axisLine={false} tickLine={false} tickFormatter={(v) => inr(Number(v)).replace('₹', '')} />
-          <Tooltip contentStyle={{ fontSize: 12, borderRadius: 8, border: '1px solid #e2e8f0' }} formatter={(v: number) => inr(v)} />
+          <Tooltip contentStyle={{ fontSize: 12, borderRadius: 8, border: '1px solid #e2e8f0' }} formatter={(v) => inr(Number(v))} />
           <Legend wrapperStyle={{ fontSize: 12 }} />
           <Area type="monotone" dataKey="Net Sale" stroke="#1d4ed8" strokeWidth={2.5} fill="url(#netSaleFill)" />
           <Area type="monotone" dataKey="Returns"  stroke="#dc2626" strokeWidth={2}   fill="url(#returnFill)" />

@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Navigate, Link, useNavigate } from 'react-router-dom';
+import { Navigate, Link } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Check, CheckCircle2, ChevronLeft, ChevronRight, Plus, Info } from 'lucide-react';
 import TopBar from '../components/TopBar';
 import Card from '../components/Card';
@@ -40,7 +40,6 @@ interface FormState {
 
 export default function CreateDistributor() {
   const { user } = useAuth();
-  const nav = useNavigate();
   const [step, setStep] = useState<1 | 2 | 3>(1);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [createdId, setCreatedId] = useState<string | null>(null);
